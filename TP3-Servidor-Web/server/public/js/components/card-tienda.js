@@ -1,3 +1,5 @@
+import { TiendasRepository } from "../repositories/tiendas-repository.js";
+
 export const cardTienda = (props = {}) => {
     const { tienda, router } = props;
 
@@ -7,8 +9,15 @@ export const cardTienda = (props = {}) => {
 
     card.className = 'card-tienda';
     card.textContent = tienda.getNombre();
-    img.src = tienda.getImagen();
-    img.alt = `Imagen tienda ${tienda.getNombre()}`;
+
+    const cargarImagen = async () => {
+        const imagen = await TiendasRepository.getImagen(tienda.getImagen()); // TODO Con await
+        const srcImagen = URL.createObjectURL(imagen);
+        img.src = srcImagen;
+        img.alt = `Imagen tienda ${tienda.getNombre()}`;
+        img.onload = img.onerror = () => URL.revokeObjectURL(srcImagen);
+    }
+    cargarImagen();
 
     if (tienda.getEstado() === 'abierto') {
         cartel.className = 'tienda-abierta';

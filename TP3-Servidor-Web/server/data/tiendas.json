@@ -4,34 +4,39 @@
         "tipo": "Armería",
         "nombre": "Lo de Lennon",
         "descripcion": "Venta de espadas, hachas, arcos y otras armas",
-        "imagen": "assets/img/armeria.jpg"
+        "estado": "abierto",
+        "imagen": "/api/tiendas/imagen/1"
     },
     {
         "id": "2",
         "tipo": "Herrería",
         "nombre": "El yunque de Völundr",
         "descripcion": "Venta de armaduras, escudos y equipamiento de protección",
-        "imagen": "assets/img/herreria.jpg"
+        "estado": "abierto",
+        "imagen": "/api/tiendas/imagen/2"
     },
     {
         "id": "3",
         "tipo": "Alquimia",
         "nombre": "El almacén de Yiya Murano",
         "descripcion": "Venta de pociones, brebajes y objetos mágicos",
-        "imagen": "assets/img/alquimia.jpg"
+        "estado": "abierto",
+        "imagen": "/api/tiendas/3/imagen"
     },
     {
         "id": "4",
         "tipo": "Taberna",
         "nombre": "La taberna de Moe",
         "descripcion": "Un lugar para descansar y conseguir provisiones",
-        "imagen": "assets/img/taberna.jpg"
+        "estado": "abierto",
+        "imagen": "/api/tiendas/imagen/4"
     },
     {
         "id": "5",
         "tipo": "Mercado",
-        "nombre": "Topsy",
+        "nombre": "Gran mercado Topsy",
         "descripcion": "Venta de alimentos, materiales y artículos variados",
-        "imagen": "assets/img/mercado.jpg"
+        "estado": "abierto",
+        "imagen": "/api/tiendas/imagen/5"
     }
 ]

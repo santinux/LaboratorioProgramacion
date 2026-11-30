@@ -10,3 +10,5 @@ tiendasRouter.get('/:id', TiendasController.getById);
 tiendasRouter.put('/:id', TiendasController.update);
 tiendasRouter.patch('/:id', TiendasController.update);
 tiendasRouter.delete('/:id', TiendasController.delete);
+
+tiendasRouter.get('/imagen/:id', TiendasController.getImageById);

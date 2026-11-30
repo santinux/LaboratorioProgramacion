@@ -40,6 +40,7 @@ export const partida = (router) => {
                     datos.tipo,
                     datos.nombre,
                     datos.descripcion,
+                    datos.estado,
                     datos.imagen
                 );
                 contenedorTiendas.appendChild(cardTienda({ tienda, router }));
@@ -48,7 +49,6 @@ export const partida = (router) => {
             console.error(error);
         }
     };
-
     cargarTiendas();
 
     h1.appendChild(idPartida);

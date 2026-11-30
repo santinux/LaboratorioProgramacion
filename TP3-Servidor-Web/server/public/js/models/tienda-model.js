@@ -1,9 +1,10 @@
 export class Tienda {
-    constructor(id, tipo, nombre, descripcion, imagen) {
+    constructor(id, tipo, nombre, descripcion, estado, imagen) {
         this.id = id;
         this.tipo = tipo;
         this.nombre = nombre;
         this.descripcion = descripcion;
+        this.estado = estado;
         this.imagen = imagen;
     }
 
@@ -21,6 +22,10 @@ export class Tienda {
 
     getDescripcion() {
         return this.descripcion;
+    }
+
+    getEstado() {
+        return this.estado;
     }
 
     getImagen() {

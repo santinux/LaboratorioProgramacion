@@ -1,3 +1,5 @@
+import path from 'path';
+import { fileURLToPath } from 'url';
 import { ProductosRepository } from '../repository/productos-repository.js';
 
 export class ProductosController {
@@ -30,5 +32,11 @@ export class ProductosController {
         const { id } = req.params;
         const productoEliminado = await ProductosRepository.delete({ id });
         res.json(productoEliminado);
+    }
+
+    static async getImageById(req, res) {
+        const { id } = req.params;
+        const directorioImagenes = fileURLToPath(new URL('../data/img/productos/', import.meta.url));
+        res.sendFile(path.join(directorioImagenes, `${id}.png`));
     }
 }

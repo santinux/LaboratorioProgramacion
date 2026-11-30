@@ -10,3 +10,5 @@ productosRouter.get('/:id', ProductosController.getById);
 productosRouter.put('/:id', ProductosController.update);
 productosRouter.patch('/:id', ProductosController.update);
 productosRouter.delete('/:id', ProductosController.delete);
+
+productosRouter.get('/imagen/:id', ProductosController.getImageById);

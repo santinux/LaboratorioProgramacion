@@ -16,9 +16,31 @@ export class TiendasRepository {
             .catch(error => console.error(error));
         return (response);
     }
+
     static async getById(id) {
         const response = await fetch(`/api/tiendas/${id}`)
             .then(response => response.json())
+            .catch(error => console.error(error));
+        return (response);
+    }
+
+    /**
+     * No decido cual dejar, técnicamente sería mejor recuperar la ruta de la
+     * imagen del response, pero el otro método se ve mas intuitivo (?)
+     *
+     * @param ruta
+     * @returns {Promise<Blob|void>}
+     */
+    static async getImagen(ruta) {
+        const response = await fetch(ruta)
+            .then(response => response.blob())
+            .catch(error => console.error(error));
+        return (response);
+    }
+
+    static getImagenById(id) {
+        const response = fetch(`/api/tiendas/${id}/imagen`)
+            .then(response => response.blob())
             .catch(error => console.error(error));
         return (response);
     }
